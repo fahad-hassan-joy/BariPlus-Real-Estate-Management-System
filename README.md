@@ -19,7 +19,8 @@
 
 ## 👤 Author & Maintainer
 
-**Developer:** **Fahad Hassan Joy** 
+**Developer:** **Fahad Hassan Joy**
+
 **Supervisor:**  
 **Dr. Md. Shafenoor Amin**  
 Assistant Professor  
